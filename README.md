@@ -3,7 +3,7 @@
   <img src="images/header-light.png" alt="MacDonald Mbizo. Software that keeps working when the internet doesn't.">
 </picture>
 
-I build apps for phones, watches, Windows and the web. Most keep your data on your own device, so they carry on when the connection drops. I have a B.Sc. (Hons) in Software Engineering and an M.Sc. in Big Data Analytics.
+I build apps for phones, watches, Windows and the web. Most keep your data on your own device, so they carry on when the connection drops. I am PMP® certified, have a B.Sc. (Hons) in Software Engineering and an M.Sc. in Big Data Analytics.
 
 ## Selected work
 
