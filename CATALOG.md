@@ -52,5 +52,5 @@ Some school and client work isn't listed.
 | Project | What it does | Built with |
 |---|---|---|
 | **Aegis** | Tests investment strategies on past data, then paper-trades the best one | Python, Next.js |
-| **Billboard Hot 100** | Asks whether number-one songs are more cheerful, using charts from 1958 to 2021 | R |
+| **[Billboard Hot 100](https://github.com/MacMbizo/data-analysis-using-R)** | Asks whether number-one songs are more cheerful, using charts from 1958 to 2021 | R |
 | **Bike light reviews** | Asks whether star ratings match what 2,000 reviewers wrote | Python, DistilBERT |

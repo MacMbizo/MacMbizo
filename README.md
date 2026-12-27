@@ -7,7 +7,7 @@ I build apps for phones, watches, Windows and the web. Most keep your data on yo
 
 ## Selected work
 
-The code of Hushline and Kitchen Inventory is open. The others are private for now.
+The code of Hushline and Kitchen Inventory is open. The others here are private for now.
 
 <table>
 <tr>
@@ -54,7 +54,7 @@ The code of Hushline and Kitchen Inventory is open. The others are private for n
 
 ## Data work
 
-- **Are number-one songs more cheerful?** Slightly, but not because they are number ones. Billboard Hot 100, 1958 to 2021. <sub>R</sub>
+- **[Are number-one songs more cheerful?](https://github.com/MacMbizo/data-analysis-using-R)** Slightly, but not because they are number ones. Billboard Hot 100, 1958 to 2021. <sub>R</sub>
 - **Do star ratings match what reviewers write?** Mostly. A model that never saw the stars agreed with 87% of them, leaving out three-star reviews. <sub>Python, DistilBERT</sub>
 
 ## Contact
