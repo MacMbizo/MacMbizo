@@ -1,93 +1,62 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/header-dark.png">
+  <img src="images/header-light.png" alt="MacDonald Mbizo. Software that keeps working when the internet doesn't.">
+</picture>
 
-# Hi there, I'm MacDonald Mbizo 👋
+I build apps for phones, watches, Windows and the web. Most keep your data on your own device, so they carry on when the connection drops. I have a B.Sc. (Hons) in Software Engineering and an M.Sc. in Big Data Analytics.
 
-### **Full-Stack & Desktop Software Engineer · Solutions Architect · Data Specialist**
-*B.Sc. (Hons) Software Engineering · M.Sc. Big Data Analytics*
+## Selected work
 
-<p align="center">
-  <a href="mailto:macmbizo@gmail.com"><img src="https://img.shields.io/badge/Email-macmbizo%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/MacMbizo"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+Hushline's code is open. The others are private for now.
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/MacMbizo/hushline"><img src="images/hushline.png" alt="Hushline on two phones: protection active, and the list of blocked calls"></a>
+<p><a href="https://github.com/MacMbizo/hushline"><b>Hushline</b></a><br>Turns away calls by country code or prefix. It never connects to the internet.<br><sub>Android · Kotlin, Jetpack Compose</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="images/breath-word.png" alt="Breath and Word: John 15 with the Greek beside it">
+<p><b>Breath & Word</b><br>An offline-first Bible app, built around prayer and study.<br><sub>Android, iPad, Windows · TypeScript, React Native, Tauri</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="images/root-and-vessel.png" alt="Root and Vessel on two phones: the weekly meal plan and the shopping list">
+<p><b>Root & Vessel</b><br>Plans meals around the nutrients you need and the kitchen tools you have.<br><sub>Android, web · TypeScript, React Native, Next.js</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="images/kitchen-inventory.png" alt="Kitchen Inventory: a stock list with expired and low items marked">
+<p><b>Kitchen Inventory</b><br>Shows a shared kitchen what is running low and what to use first.<br><sub>Windows · C#, .NET, WPF, SQLite</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="images/cairn-guardian.png" alt="Cairn Guardian: planned file changes waiting for approval">
+<p><b>Cairn Guardian</b><br>Tidies and backs up your files. You approve each plan, and can undo it.<br><sub>Windows · Rust, Tauri, React</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="images/litho.png" alt="Litho: Markdown on the left and the finished page on the right">
+<p><b>Litho</b><br>A Markdown editor that also grades the docs of all your projects.<br><sub>Windows · TypeScript, React, Electron</sub></p>
+</td>
+</tr>
+</table>
 
-</div>
+## More projects
 
-## 📌 About Me
+- **EnvAtlas**: Maps each project's cloud services, and keeps the secrets in one encrypted vault. <sub>Windows · TypeScript, Electron</sub>
+- **Wingbeat**: A Galaxy Watch app for two people living far apart. <sub>Wear OS · Kotlin</sub>
+- **PaperPilot**: One place to write a thesis, from the first PDF to the final Word file. An early build. <sub>Windows · Rust, Tauri, React</sub>
+- **Whetstone**: Two AI reviewers argue over a plan until every point is settled. <sub>Local web · TypeScript, MCP</sub>
+- **Aegis**: Tests investment strategies on past data, then paper-trades the best one. <sub>Web · Python, Next.js</sub>
 
-I am a Software Engineer and Solutions Developer with an academic foundation spanning a **B.Sc. (Hons) in Software Engineering** and a **Master's in Big Data Analytics**. 
+[See the full list of apps and tools](CATALOG.md)
 
-I specialize in building **high-reliability desktop systems**, **offline-first mobile platforms**, and **data-intensive reconciliation engines**. My focus is on transactional integrity, resilient CI/CD pipelines, and crafting clean, purpose-driven tools that solve concrete real-world operational problems.
+## Data work
 
-- 🔭 **Building**: Offline-first ecosystems, enterprise desktop suites, and automated financial/data reconciliation tools.
-- 💡 **Engineering Philosophy**: Offline resilience, strict data schemas, zero-bloat architecture, and comprehensive observability.
-- 🎯 **Target Domains**: Full-Stack Architecture, Production Desktop (.NET 8 / WPF), Data Engineering & Cloud Integrations.
+- **Are number-one songs more cheerful?** Slightly, but not because they are number ones. Billboard Hot 100, 1958 to 2021. <sub>R</sub>
+- **Do star ratings match what reviewers write?** Mostly. A model that never saw the stars agreed with 87% of them, leaving out three-star reviews. <sub>Python, DistilBERT</sub>
 
----
+## Contact
 
-## 🛠️ Tech Stack & Tooling
-
-<div align="center">
-
-| Domain | Technologies & Libraries |
-| :--- | :--- |
-| **Languages** | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) |
-| **Desktop & Mobile** | ![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) |
-| **Web & Back-End** | ![Next.js](https://img.shields.io/badge/Next.js%2014-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-| **Databases & ORM** | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
-| **Data & BI** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![SSIS / ETL](https://img.shields.io/badge/ETL_Pipelines-00599C?style=flat-square) ![Data Warehouse](https://img.shields.io/badge/Data_Warehousing-CC292B?style=flat-square) |
-| **DevOps & Quality** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
-
-</div>
-
----
-
-## 🚀 Flagship Solutions
-
-### 🍽️ [InventoryApp](https://github.com/MacMbizo/InventoryApp)
-> **Production-grade Windows Desktop Application (.NET 8 / WPF)**
-- **Architecture**: MVVM architecture on .NET 8 WPF with Entity Framework Core and embedded SQLite persistence.
-- **Observability & Diagnostics**: Full Sentry error and crash monitoring integration with automated diagnostic runtime log and memory dump collection.
-- **Robust CI/CD**: GitHub Actions workflow orchestrating build, unit/smoke testing, database migration verification, headless desktop startup tests, and automated win-x64 artifact distribution.
-
-### 🛡️ [MccShepherd](https://github.com/MacMbizo/mcc-shepherd)
-> **Offline-First Student Conduct & Pastoral Care Ecosystem**
-- **Architecture**: Built for institutional boarding-school environments with intermittent connectivity using a local-first SQLite mutation queue that automatically mirrors to Supabase Postgres.
-- **Multi-Tenant Security**: Rigorous Row-Level Security (RLS) partition by school institution with PL/pgSQL database triggers driving dynamic progressive sanction rules and linear heat decay algorithms.
-- **Multi-Platform**: Expo 57 / React Native cross-platform mobile client paired with a Next.js 14 executive leadership analytics dashboard.
-
----
-
-## 🧰 Focused Tools & Engines
-
-A collection of lightweight, single-purpose utilities engineered for high performance, local execution, and strict integrity:
-
-| Project | Description | Stack | Status |
-| :--- | :--- | :--- | :--- |
-| **[Sightline](https://github.com/MacMbizo/sightline)** | Developer contextual navigator for AI skills, plugins, and MCP tools. Runs 100% locally with zero external npm dependencies. | Node.js 20+ | Active Engine |
-| **[MergeMind](https://github.com/MacMbizo/mergermind)** | Offline inventory 120+ Day Age Analysis reconciliation engine. Cuts manual multi-workbook consolidation to <2 mins with 100% row transactional integrity. | Python · Streamlit · Pandas | Production Tool |
-| **[AVES](https://github.com/MacMbizo/aves)** | Automated Vehicle Expenditure System for accounting ledgers. Ingests Pastel workbooks, classifies pooled costs, and produces reconciled reports. | Python · Streamlit · SQLite | Production Tool |
-| **[NutriPlan](https://github.com/MacMbizo/nutriplan)** | Nutrient-first, constraint-aware smart meal planning engine matching dietary requirements against in-stock ingredients. | Next.js 14 · Fastify · Prisma | In Development |
-| **[PigeonPrompt v2](https://github.com/MacMbizo/pigeonpromptv2)** | Lightweight interface for rapid prompt engineering, structure testing, and model prompt refinement. | TypeScript · Web | Active Tool |
-
----
-
-## 📊 Analytics & Applied Engineering
-
-- **Computer Vision**: [Access Control with Facial Recognition](https://github.com/MacMbizo/access_control_with_facial_recognition) — Biometric facial authentication using OpenCV and Python.
-- **Data Warehousing & BI**: [NorthwindETL](https://github.com/MacMbizo/NorthwindETL) / [etl-ssis](https://github.com/MacMbizo/etl-ssis) — Relational data extraction, transformation, dimensional modeling, and OLAP star-schema design.
-- **Statistical Analytics**: [Billboard 100 Data Analysis](https://github.com/MacMbizo/data-analysis-using-R) — Exploratory and inferential data modeling in R.
-
----
-
-<div align="center">
-
-### 📈 GitHub Overview
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=MacMbizo&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="MacDonald's GitHub Stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=MacMbizo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-</div>
+[mmbizo@gmail.com](mailto:mmbizo@gmail.com)
