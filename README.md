@@ -7,7 +7,7 @@ I build apps for phones, watches, Windows and the web. Most keep your data on yo
 
 ## Selected work
 
-Hushline's code is open. The others are private for now.
+The code of Hushline and Kitchen Inventory is open. The others are private for now.
 
 <table>
 <tr>
@@ -26,8 +26,8 @@ Hushline's code is open. The others are private for now.
 <p><b>Root & Vessel</b><br>Plans meals around the nutrients you need and the kitchen tools you have.<br><sub>Android, web · TypeScript, React Native, Next.js</sub></p>
 </td>
 <td width="50%" valign="top">
-<img src="images/kitchen-inventory.png" alt="Kitchen Inventory: a stock list with expired and low items marked">
-<p><b>Kitchen Inventory</b><br>Shows a shared kitchen what is running low and what to use first.<br><sub>Windows · C#, .NET, WPF, SQLite</sub></p>
+<a href="https://github.com/MacMbizo/InventoryApp"><img src="images/kitchen-inventory.png" alt="Kitchen Inventory: a stock list with expired and low items marked"></a>
+<p><a href="https://github.com/MacMbizo/InventoryApp"><b>Kitchen Inventory</b></a><br>Shows a shared kitchen what is running low and what to use first.<br><sub>Windows · C#, .NET, WPF, SQLite</sub></p>
 </td>
 </tr>
 <tr>
