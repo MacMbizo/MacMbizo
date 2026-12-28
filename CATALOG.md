@@ -20,7 +20,7 @@ Some school and client work isn't listed.
 |---|---|---|---|
 | **Cairn Guardian** | Keeps your files tidy, backed up and searchable, with undo for each change | Windows | Rust, Tauri, React |
 | **[Kitchen Inventory](https://github.com/MacMbizo/InventoryApp)** | Shows what is in the kitchen, what is running low and what to use first | Windows | C#, .NET, WPF |
-| **PaperPilot** | Takes a thesis from the first PDF to the final Word file. An early build | Windows | Rust, Tauri, React |
+| **Thread & Spine** | Takes a thesis from the first PDF to the final Word file. An early build | Windows | Rust, Tauri, React |
 
 ## Finance and stock
 
