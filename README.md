@@ -59,4 +59,4 @@ The code of Hushline and Kitchen Inventory is open. The others here are private 
 
 ## Contact
 
-[mmbizo@gmail.com](mailto:mmbizo@gmail.com)
+[mmbizo@gmail.com](mailto:mmbizo@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mac-mbizo)
