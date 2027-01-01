@@ -20,7 +20,7 @@ Some school and client work isn't listed.
 |---|---|---|---|
 | **Cairn Guardian** | Keeps your files tidy, backed up and searchable, with undo for each change | Windows | Rust, Tauri, React |
 | **[Kitchen Inventory](https://github.com/MacMbizo/InventoryApp)** | Shows what is in the kitchen, what is running low and what to use first | Windows | C#, .NET, WPF |
-| **Thread & Spine** | Takes a thesis from the first PDF to the final Word file. An early build | Windows | Rust, Tauri, React |
+| **Thread & Spine** | Takes a thesis from the first PDF to the final Word file | Windows | Rust, Tauri, React |
 
 ## Finance and stock
 
@@ -45,7 +45,7 @@ Some school and client work isn't listed.
 
 | App | What it does | State | Built with |
 |---|---|---|---|
-| **Linden** | Pastoral care and attendance for church teen ministry leaders | Working demo | TypeScript, React, Expo, Supabase |
+| **Linden** | Pastoral care and attendance for church teen ministry leaders | Web | TypeScript, React, Expo, Supabase |
 
 ## Data
 

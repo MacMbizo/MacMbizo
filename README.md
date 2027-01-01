@@ -46,7 +46,7 @@ The code of Hushline and Kitchen Inventory is open. The others here are private 
 
 - **EnvAtlas**: Maps each project's cloud services, and keeps the secrets in one encrypted vault. <sub>Windows · TypeScript, Electron</sub>
 - **Wingbeat**: A Galaxy Watch app for two people living far apart. <sub>Wear OS · Kotlin</sub>
-- **Thread & Spine**: One place to write a thesis, from the first PDF to the final Word file. An early build. <sub>Windows · Rust, Tauri, React</sub>
+- **Thread & Spine**: One place to write a thesis, from the first PDF to the final Word file. <sub>Windows · Rust, Tauri, React</sub>
 - **Whetstone**: Two AI reviewers argue over a plan until every point is settled. <sub>Local web · TypeScript, MCP</sub>
 - **Aegis**: Tests investment strategies on past data, then paper-trades the best one. <sub>Web · Python, Next.js</sub>
 
